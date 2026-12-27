@@ -1,9 +1,9 @@
 {
   "name": "Taras Shevchenko",
   "username": "fipsyatina",
-  "focus": "AI infrastructure & distributed systems",
-  "status": "Open to work",
-  "university": "University of Technology and Arts",
+  "focus": "Python / AI development",
+  "status": "Open to work in Python / AI development",
+  "university": "Wroclaw Business University of Applied Sciences",
   "degree": "Software Engineering",
   "location": "Wrocław, Poland",
   "birthplace": "Cherkasy, Ukraine",
@@ -11,8 +11,6 @@
   "birth_timezone": "Europe/Kyiv",
   "email": "fipstaras@gmail.com",
   "discord": "fipss",
-  "linkedin": "https://www.linkedin.com/in/taras-shevchenko-dev/",
-  "hobby": "Game development",
-  "campus": "ATA Wrocław",
-  "languages": "Python & C++"
+  "linkedin": "https://www.linkedin.com/in/taras-shevchenko-a62643279/",
+  "hobby": "Game development"
 }
