@@ -10,10 +10,6 @@
   <a href="https://github.com/fipsyatina">GitHub</a>
 </p>
 
-## Featured project
-
-**[Ribterra Engine](https://github.com/fipsyatina/ribterra-engine)** is an experimental C++20 engine for a settlement game. Its [simulation and server](https://github.com/fipsyatina/ribterra-engine/blob/main/docs/ARCHITECTURE.md) process commands at fixed time steps and keep game logic separate from rendering.
-
 <details>
 <summary>About me · text version</summary>
 
