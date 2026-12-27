@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="790" viewBox="0 0 1200 790" role="img" aria-labelledby="title desc">
 <title id="title">Taras Shevchenko — GitHub profile</title>
-<desc id="desc">ASCII portrait, Python and AI development, education, languages, contacts and public GitHub statistics.</desc>
+<desc id="desc">ASCII portrait, Python and C++, education, languages, contacts and public GitHub statistics.</desc>
 <rect width="1200" height="790" rx="16" fill="#161b22"/>
 <style>text{font-family:Consolas,"Liberation Mono",Menlo,monospace;font-size:15px} .portrait{font-size:11px} text{white-space:pre}</style>
 <text x="28" y="38" fill="#7ee787" >taras@fipsyatina:~$ whoami</text>
@@ -45,7 +45,7 @@
 <text x="28" y="623.0" fill="#c9d1d9" class="portrait" xml:space="preserve" textLength="460" lengthAdjust="spacingAndGlyphs">.                         `,!i|rrrr|i!,`                        </text>
 <text x="28" y="636.5" fill="#c9d1d9" class="portrait" xml:space="preserve" textLength="460" lengthAdjust="spacingAndGlyphs">                                                                </text>
 <text x="28" y="714" fill="#a5d6ff" >TARAS SHEVCHENKO</text>
-<text x="28" y="739" fill="#ffa657" >Python / AI DEVELOPMENT</text>
+<text x="28" y="739" fill="#ffa657" >PYTHON &amp; C++</text>
 <text x="28" y="764" fill="#7ee787" >[ open to work ]</text>
 <path d="M502 65 V764" stroke="#30363d"/>
 <text x="530" y="38" fill="#c9d1d9" >taras@shevchenko</text>
@@ -55,10 +55,10 @@
 <text x="701" y="76" fill="#a5d6ff" >Taras Shevchenko</text>
 <text x="530" y="100" fill="#ffa657" >Focus</text>
 <text x="584" y="100" fill="#8492a6" > ........... </text>
-<text x="701" y="100" fill="#a5d6ff" >Python / AI development</text>
+<text x="701" y="100" fill="#a5d6ff" >AI infrastructure &amp; distributed systems</text>
 <text x="530" y="124" fill="#ffa657" >Status</text>
 <text x="593" y="124" fill="#8492a6" > .......... </text>
-<text x="701" y="124" fill="#7ee787" >Open to work · Python / AI</text>
+<text x="701" y="124" fill="#7ee787" >Open to work</text>
 <text x="530" y="148" fill="#ffa657" >Location</text>
 <text x="611" y="148" fill="#8492a6" > ........ </text>
 <text x="701" y="148" fill="#a5d6ff" >Wrocław, Poland</text>
@@ -72,8 +72,10 @@
 <path d="M647 233 H1170" stroke="#30363d"/>
 <text x="530" y="264" fill="#ffa657" >University</text>
 <text x="629" y="264" fill="#8492a6" > ...... </text>
-<text x="701" y="264" fill="#a5d6ff" >Wroclaw Business University</text>
-<text x="701" y="288" fill="#a5d6ff" >of Applied Sciences</text>
+<text x="701" y="264" fill="#a5d6ff" >University of Technology and Arts</text>
+<text x="530" y="288" fill="#ffa657" >Campus</text>
+<text x="593" y="288" fill="#8492a6" > .......... </text>
+<text x="701" y="288" fill="#a5d6ff" >ATA Wrocław</text>
 <text x="530" y="312" fill="#ffa657" >Studying</text>
 <text x="611" y="312" fill="#8492a6" > ........ </text>
 <text x="701" y="312" fill="#a5d6ff" >Software Engineering</text>
@@ -105,7 +107,7 @@
 <text x="701" y="591" fill="#a5d6ff" >fipss</text>
 <text x="530" y="615" fill="#ffa657" >LinkedIn</text>
 <text x="611" y="615" fill="#8492a6" > ........ </text>
-<text x="701" y="615" fill="#a5d6ff" >taras-shevchenko-a62643279</text>
+<text x="701" y="615" fill="#a5d6ff" >taras-shevchenko-dev</text>
 <text x="530" y="657" fill="#c9d1d9" >- GitHub stats · public</text>
 <path d="M755 652 H1170" stroke="#30363d"/>
 <text x="530" y="683" fill="#ffa657" >Repositories</text>
