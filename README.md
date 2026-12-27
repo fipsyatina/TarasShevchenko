@@ -10,9 +10,7 @@
   <a href="https://github.com/fipsyatina">GitHub</a>
 </p>
 
-## Selected projects
-
-**[PathExperiment](https://github.com/fipsyatina/PathExperiment)** is a C++20 app for comparing four pathfinding algorithms. On the [120 × 80 weighted map](https://github.com/fipsyatina/PathExperiment/blob/main/maps/large-weighted.pemap), A* and Dijkstra both found a route costing 155. A* expanded 1,716 cells and Dijkstra expanded 6,726.
+## Featured project
 
 **[Ribterra Engine](https://github.com/fipsyatina/ribterra-engine)** is an experimental C++20 engine for a settlement game. Its [simulation and server](https://github.com/fipsyatina/ribterra-engine/blob/main/docs/ARCHITECTURE.md) process commands at fixed time steps and keep game logic separate from rendering.
 
